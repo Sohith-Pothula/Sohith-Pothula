@@ -1,67 +1,35 @@
-﻿<div align="center">
+<img src="assets/cover.webp" width="100%" alt="Sohith Pothula · AI Engineer">
 
-<a href="https://github.com/Sohith-Pothula">
-  <img src="./assets/header.svg" width="100%" alt="Sohith Pothula | Data Science, Machine Learning, AI Engineering" />
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sohith-pothula/" target="_blank" rel="noopener noreferrer"><img src="assets/linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:sohithpothual@gmail.com" target="_blank" rel="noopener noreferrer"><img src="assets/email.svg" height="38" alt="Email Sohith"></a>
+  <a href="https://x.com/Sohith_Pothula" target="_blank" rel="noopener noreferrer"><img src="assets/x.svg" height="38" alt="X"></a>
+  <a href="https://leetcode.com/u/Sohith_Pothula/" target="_blank" rel="noopener noreferrer"><img src="assets/leetcode.svg" height="38" alt="LeetCode"></a>
+</p>
 
-<br/><br/>
+I’m **Sohith**, an AI engineer building retrieval systems and agents in Python. When an agent gives a convincing but wrong answer, I want to know what it retrieved, which tool it called and how to catch the same mistake in an eval.
 
-<a href="https://www.linkedin.com/in/sohith-pothula/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://x.com/sohith_pothula"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-<a href="https://www.kaggle.com/sohithpothula"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-<a href="https://leetcode.com/u/sohith_pothula/"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-<a href="mailto:sohithpothual@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+## <img src="assets/slashes.svg" width="22" alt=""> My stack
 
-<br/>
+| Area | Tools and skills |
+| :--- | :--- |
+| Agents & retrieval | LangChain, LangGraph, MCP, RAG |
+| Quality & safety | LLM evals, AI guardrails |
+| Backend | Python, FastAPI, Pydantic, SQL |
+| Architecture & delivery | System design, Docker, Git/GitHub |
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## <img src="assets/slashes.svg" width="22" alt=""> Latest projects
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, focus, goal" />
+I gave my webcam two very different jobs.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+**[Dr Doom](https://github.com/Sohith-Pothula/Dr-Vector-Von-Doom)** &nbsp;·&nbsp; Snap your fingers to suit up as Doctor Doom in an AR mirror. Hand gestures trigger spells and spatial audio.
 
-<img src="./assets/pipeline.svg" width="100%" alt="Workflow: Data, EDA, Features, Model, Deploy" />
+**[Form Check](https://github.com/Sohith-Pothula/Form-Check)** &nbsp;·&nbsp; A dumbbell coach that tracks your joints with MediaPipe, checks each rep and gives spoken feedback while you lift.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## <img src="assets/slashes.svg" width="22" alt=""> Featured repos
 
-<img src="./assets/stack-orbit.svg" width="100%" alt="Tech stack orbiting AI/ML" />
+[**Gen&nbsp;AI&nbsp;Laboratory**](https://github.com/Sohith-Pothula/GenAI-Laboratory) &emsp; [**Agentic&nbsp;AI&nbsp;Laboratory**](https://github.com/Sohith-Pothula/AgenticAI-Laboratory) &emsp; [**DSA**](https://github.com/Sohith-Pothula/DSA-Laboratory) &emsp; [**Projects**](https://github.com/Sohith-Pothula/Projects)
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## <img src="assets/slashes.svg" width="22" alt=""> Contributions
 
-<h2>🚀 Featured Projects</h2>
-
-<table>
-<tr>
-<td><a href="https://github.com/Sohith-Pothula/NovaChat"><img src="./assets/card-novachat.svg" width="480" alt="NovaChat" /></a></td>
-<td><a href="https://github.com/Sohith-Pothula/The-Interview-Agent"><img src="./assets/card-interview-agent.svg" width="480" alt="The Interview Agent" /></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/Sohith-Pothula/RAG-Teaching-Assistant"><img src="./assets/card-rag-assistant.svg" width="480" alt="RAG Teaching Assistant" /></a></td>
-<td><a href="https://github.com/Sohith-Pothula/Churn-Model"><img src="./assets/card-churn-model.svg" width="480" alt="Churn Model" /></a></td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<img src="./assets/training.svg" width="100%" alt="Training curve: loss falling, accuracy rising" />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<h2>🔥 Consistency</h2>
-
-<img src="https://streak-stats.demolab.com?user=Sohith-Pothula&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br/><br/>
-
-<h2> Contribution activity graph</h2>
-
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Sohith-Pothula/Sohith-Pothula/output/galaga-contribution-graph.svg?v=2" width="100%" alt="Contribution Galaga" />
-
-<br/>
-
-<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. Let's build something." />
-
-</div>
+<img src="assets/multiverse.svg" width="100%" alt="My public GitHub contributions by month over the last six months, including the current month to date. Each bar represents a month in a different comic universe.">

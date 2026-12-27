@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="title description">
+  <title id="title">Sohith Pothula · Contribution multiverse</title>
+  <desc id="description">Public contributions by month, including the current month to date. Jul 2026 — 0, Aug 2026 — 7, Sep 2026 — 4, Oct 2026 — 3, Nov 2026 — 5, Dec 2026 — 11</desc>
+  <defs>
+    <style>
+      text {font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#ffedc6}
+      .hero {font-size:18px;letter-spacing:1px;fill:#ffad59}
+      .number {font-size:32px;font-weight:900}
+      .month {font-size:22px;letter-spacing:2px}
+      .ink {fill:#100d0d;stroke:#100d0d;stroke-linejoin:round}
+      .cream {fill:#ffedc6}
+      .fire {fill:#ff5826}
+    </style>
+    <linearGradient id="power" x2="0" y2="1">
+      <stop stop-color="#ffb32a"/><stop offset=".42" stop-color="#ff6915"/><stop offset="1" stop-color="#e52619"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2=".22" y2="1">
+      <stop stop-color="#e51f14"/><stop offset="1" stop-color="#ff9719"/>
+    </linearGradient>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="4.5" cy="4.5" r="2.2" fill="#50110b"/>
+    </pattern>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(38)">
+      <path d="M0 0v9" stroke="#540700" stroke-width="3" opacity=".38"/>
+    </pattern>
+    <g id="rays" fill="#2a0a09">
+      <path d="M0 0h28l51 64L8 22l49 37L0 31ZM0 42l62 31L0 56ZM0 66l82 13L0 74ZM0 87l65-6L0 112ZM0 142l81-53-59 61H0ZM47 150l45-55-27 55ZM77 0l16 56L60 0Z"/>
+    </g>
+    <g id="burst">
+      <path fill="url(#sky)" d="M0 0h200v150H0z"/>
+      <path fill="url(#dots)" opacity=".43" d="M0 0h200v150H0z"/>
+      <use href="#rays"/><use href="#rays" transform="translate(200 150) rotate(180)"/>
+      <path fill="#ff9c18" d="m90 75-24-48 29 28 16-50 5 45 40-25-27 41 48 14-48 8 15 38-37-25-22 36 3-32-46 7 30-27-42-5z"/>
+    </g>
+    <path id="spoke" d="M0-77V77M-100 0H100M-82-77 82 77M-82 77 82-77"/>
+    <path id="web" d="M0-70Q11-45 51-48Q45-16 95 0Q48 7 51 48Q21 41 0 70Q-11 45-51 48Q-45 16-95 0Q-48-7-51-48Q-21-41 0-70Z"/>
+    <path id="horn" d="M95 90Q84 65 57 56Q28 43 45 4Q18 25 23 52Q24 70 51 79L81 101Z"/>
+    <path id="rim" d="M57 86L80 95L94 126L66 113Z"/>
+    <path id="leg" d="M-5 0L-30-15L-55-57L-37-11L-15 5L-45 0L-78-32L-51 7L-17 12L-48 22L-69 56L-42 28L-12 19L-28 42L-31 75L-21 46L0 17Z"/>
+    <path id="node" d="M-6-57H6L4-43H-4Z"/>
+    <g id="third">
+      <use href="#node"/><use href="#node" transform="rotate(30)"/>
+      <use href="#node" transform="rotate(60)"/><use href="#node" transform="rotate(90)"/>
+    </g>
+    <clipPath id="strip"><rect y="72" width="1200" height="150"/></clipPath>
+  </defs>
+  <path fill="#100d0d" d="M0 0h1200v500H0z"/>
+  <path fill="#fc341e" d="M0 10H349L328 66H0Z"/>
+  <path fill="#ff9e23" d="M0 5H339L318 60H0Z"/>
+  <path fill="#fc3617" d="M350 5h11l-21 55h-11ZM369 5h5l-21 55h-5Z"/>
+  <g transform="translate(24 46) skewX(-11)">
+    <text style="fill:#100d0d;font-size:37px;font-weight:900;letter-spacing:-1px">MULTIVERSE</text>
+  </g>
+  <text x="403" y="45" font-size="26" letter-spacing="1">30 CONTRIBUTIONS</text>
+  <text x="1175" y="45" text-anchor="end" font-size="23" style="fill:#ffac54">JUL – DEC 2026</text>
+  <g clip-path="url(#strip)">
+    <!-- Thunder -->
+    <g transform="translate(0 72)">
+      <use href="#burst"/>
+      <path class="cream" d="M19 0H46L37 28L55 20L33 63L54 54L19 114L31 71L13 82L30 40L14 48ZM160 0H183L148 38L183 28L147 78L170 70L127 145L146 89L127 95L154 46L120 60Z"/>
+      <g transform="rotate(31 100 74)" class="ink" stroke-width="6">
+        <path d="M91 67H109V145H91Z" fill="#ff8222"/>
+        <path d="M91 81L109 74M91 95L109 88M91 109L109 102M91 123L109 116M91 137L109 130" stroke-width="4"/>
+        <path d="M43 30L53 20H147L157 30V63L147 73H53L43 63Z" fill="#ffda92"/>
+        <path d="M63 21V72M137 21V72M64 61H136M74 34H120" fill="none" stroke-width="5"/>
+        <path d="M69 55L112 29H131L86 55Z" fill="#ff8f1f" stroke="none"/>
+      </g>
+    </g>
+    <!-- Castle silhouette -->
+    <g transform="translate(200 72)">
+      <path fill="url(#sky)" d="M0 0h200v150H0z"/>
+      <path fill="url(#dots)" opacity=".5" d="M0 0h200v150H0z"/>
+      <circle cx="112" cy="69" r="61" fill="#ffd582"/>
+      <path fill="#ff7315" d="M0 60l58-10 35 2-26 6ZM128 39l72-10v12ZM0 106l55-15 62 11L86 128Z"/>
+      <path class="ink" d="M0 144L32 124L44 121V71L38 75L51 35L64 75L58 71V85L69 80V46L80 30L88 45V73L94 67V34L88 37L104 0L119 37L114 34V59L126 70V51L133 38L141 51V84L153 89V72L148 76L163 34L177 76L171 72V116L200 135V150H0Z"/>
+      <path class="fire" d="M47 75h5v16h-5ZM100 40h5v18h-5ZM158 77h5v16h-5ZM76 53h4v10h-4ZM129 59h4v10h-4ZM92 139v-27l10-10 10 10v27ZM15 150l56-24-22 19 31-7-10 12ZM139 125l47 25h-26Z"/>
+      <path d="M17 23l8 3 9-5M50 15l7 4 9-5M171 17l6 3 8-5" stroke="#100d0d" stroke-width="3.5" fill="none"/>
+    </g>
+    <!-- Reactor -->
+    <g transform="translate(400 72)">
+      <use href="#burst"/>
+      <g transform="translate(100 75) rotate(-8)">
+        <circle r="68" fill="#100d0d"/>
+        <circle r="61" fill="none" stroke="#ff8022" stroke-width="4" stroke-dasharray="48 9 7 6"/>
+        <g fill="#ffdfaa"><use href="#third"/><use href="#third" transform="rotate(120)"/><use href="#third" transform="rotate(240)"/></g>
+        <circle r="39" fill="#f84617"/>
+        <path d="M-36-21H36L0 38Z" fill="#ffebbd" stroke="#100d0d" stroke-width="6"/>
+        <path d="M-19-11H19L0 20Z" fill="#ff8226"/>
+        <path d="M-11-6H11L0 11Z" fill="#fff5de"/>
+      </g>
+    </g>
+    <!-- Impact -->
+    <g transform="translate(600 72)">
+      <use href="#burst"/>
+      <path class="cream" d="M1 129L40 84L11 70L34 66L8 18L65 40L73 1L95 27L126 4L137 35L192 12L167 57L198 70L159 95L190 149L112 114L48 147L48 112Z"/>
+      <g transform="rotate(-12 100 75)" stroke="#100d0d" stroke-width="6" stroke-linejoin="round" fill="#ff8226">
+        <path d="M66 150L65 117L46 91L46 48L57 34L71 34L81 22L99 25L109 17L127 22L141 25L150 36L151 89L133 118L132 162Z"/>
+        <path d="M71 34L70 65L58 71L46 66M99 24L97 61L82 67L70 61M127 22L124 62L114 69L97 61M124 62L138 69L150 61" fill="none"/>
+        <path d="M47 90L50 70L63 63L102 68L105 79L95 89L74 90L82 102" fill="#ffb640"/>
+        <path d="M97 91L121 86L146 70L138 94L119 115L94 119L81 108L105 106Z" fill="#100d0d"/>
+        <path d="M74 129L97 135L124 126" fill="none"/>
+      </g>
+    </g>
+    <!-- Trickster crown -->
+    <g transform="translate(800 72)">
+      <use href="#burst"/>
+      <circle cx="100" cy="81" r="57" fill="#100d0d"/>
+      <g stroke="#100d0d" stroke-width="5" fill="#ffdd97">
+        <use href="#horn"/><use href="#horn" transform="translate(200 0) scale(-1 1)"/>
+        <path d="M49 77L80 88L100 57L120 88L151 77L147 120L121 132L117 105L100 134L83 105L79 132L53 120Z"/>
+        <path d="M100 81L108 93L100 109L92 93Z" fill="#f23c16"/>
+      </g>
+      <g fill="#f75016"><use href="#rim"/><use href="#rim" transform="translate(200 0) scale(-1 1)"/></g>
+    </g>
+    <!-- Web -->
+    <g transform="translate(1000 72)">
+      <path fill="url(#sky)" d="M0 0h200v150H0z"/>
+      <path fill="url(#dots)" opacity=".52" d="M0 0h200v150H0z"/>
+      <g transform="translate(100 75)" fill="none" stroke="#ffdfa4" stroke-width="2.8">
+        <use href="#spoke"/><use href="#web"/><use href="#web" transform="scale(.6)"/><use href="#web" transform="scale(1.5)"/>
+        <g class="ink" stroke-width="2" transform="rotate(13) translate(0 -8)">
+          <use href="#leg"/><use href="#leg" transform="scale(-1 1)"/>
+          <path d="M0-28L12-15L10-6L21 10L14 34L0 50L-14 34L-21 10L-10-6L-12-15Z"/>
+          <path fill="#ff5322" d="M0 5L7 20L0 33L-7 20Z"/>
+        </g>
+      </g>
+    </g>
+    <path stroke="#100d0d" stroke-width="9" d="M200 72V222M400 72V222M600 72V222M800 72V222M1000 72V222"/>
+  </g>
+  <path stroke="#50302a" stroke-width="2" d="M0 264H1200M200 264V486M400 264V486M600 264V486M800 264V486M1000 264V486M0 437H1200"/>
+  <g transform="translate(100 0)" text-anchor="middle">
+      <title>Thor · Jul · 0 contributions</title>
+      <text class="hero" y="251">THOR</text>
+      <text class="number" y="426">0</text>
+      <text class="month" y="477">JUL</text>
+    </g>
+  <g transform="translate(300 0)" text-anchor="middle">
+      <title>Doctor Doom · Aug · 7 contributions</title>
+      <text class="hero" y="251">DOCTOR DOOM</text>
+      <rect x="-52" y="364" width="104" height="73" fill="url(#power)"/>
+      <rect x="-52" y="364" width="104" height="73" fill="url(#hatch)"/>
+      <path d="M-52 364h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="353">7</text>
+      <text class="month" y="477">AUG</text>
+    </g>
+  <g transform="translate(500 0)" text-anchor="middle">
+      <title>Iron Man · Sep · 4 contributions</title>
+      <text class="hero" y="251">IRON MAN</text>
+      <rect x="-52" y="396" width="104" height="41" fill="url(#power)"/>
+      <rect x="-52" y="396" width="104" height="41" fill="url(#hatch)"/>
+      <path d="M-52 396h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="385">4</text>
+      <text class="month" y="477">SEP</text>
+    </g>
+  <g transform="translate(700 0)" text-anchor="middle">
+      <title>Hulk · Oct · 3 contributions</title>
+      <text class="hero" y="251">HULK</text>
+      <rect x="-52" y="406" width="104" height="31" fill="url(#power)"/>
+      <rect x="-52" y="406" width="104" height="31" fill="url(#hatch)"/>
+      <path d="M-52 406h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="395">3</text>
+      <text class="month" y="477">OCT</text>
+    </g>
+  <g transform="translate(900 0)" text-anchor="middle">
+      <title>Loki · Nov · 5 contributions</title>
+      <text class="hero" y="251">LOKI</text>
+      <rect x="-52" y="385" width="104" height="52" fill="url(#power)"/>
+      <rect x="-52" y="385" width="104" height="52" fill="url(#hatch)"/>
+      <path d="M-52 385h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="374">5</text>
+      <text class="month" y="477">NOV</text>
+    </g>
+  <g transform="translate(1100 0)" text-anchor="middle">
+      <title>Spider-Man · Dec · 11 contributions</title>
+      <text class="hero" y="251">SPIDER-MAN</text>
+      <rect x="-52" y="323" width="104" height="114" fill="url(#power)"/>
+      <rect x="-52" y="323" width="104" height="114" fill="url(#hatch)"/>
+      <path d="M-52 323h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="312">11</text>
+      <text class="month" y="477">DEC</text>
+    </g>
+</svg>
