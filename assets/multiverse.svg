@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="title description">
   <title id="title">Sohith Pothula · Contribution multiverse</title>
-  <desc id="description">Public contributions by month, including the current month to date. Jul 2026 — 0, Aug 2026 — 7, Sep 2026 — 4, Oct 2026 — 3, Nov 2026 — 5, Dec 2026 — 11</desc>
+  <desc id="description">Public contributions by month, including the current month to date. Jul 2026 — 0, Aug 2026 — 7, Sep 2026 — 4, Oct 2026 — 3, Nov 2026 — 5, Dec 2026 — 8</desc>
   <defs>
     <style>
       text {font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#ffedc6}
@@ -51,7 +51,7 @@
   <g transform="translate(24 46) skewX(-11)">
     <text style="fill:#100d0d;font-size:37px;font-weight:900;letter-spacing:-1px">MULTIVERSE</text>
   </g>
-  <text x="403" y="45" font-size="26" letter-spacing="1">30 CONTRIBUTIONS</text>
+  <text x="403" y="45" font-size="26" letter-spacing="1">27 CONTRIBUTIONS</text>
   <text x="1175" y="45" text-anchor="end" font-size="23" style="fill:#ffac54">JUL – DEC 2026</text>
   <g clip-path="url(#strip)">
     <!-- Thunder -->
@@ -137,46 +137,46 @@
   <g transform="translate(300 0)" text-anchor="middle">
       <title>Doctor Doom · Aug · 7 contributions</title>
       <text class="hero" y="251">DOCTOR DOOM</text>
-      <rect x="-52" y="364" width="104" height="73" fill="url(#power)"/>
-      <rect x="-52" y="364" width="104" height="73" fill="url(#hatch)"/>
-      <path d="M-52 364h104" stroke="#ffe1a7" stroke-width="3"/>
-      <text class="number" y="353">7</text>
+      <rect x="-52" y="337" width="104" height="100" fill="url(#power)"/>
+      <rect x="-52" y="337" width="104" height="100" fill="url(#hatch)"/>
+      <path d="M-52 337h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="326">7</text>
       <text class="month" y="477">AUG</text>
     </g>
   <g transform="translate(500 0)" text-anchor="middle">
       <title>Iron Man · Sep · 4 contributions</title>
       <text class="hero" y="251">IRON MAN</text>
-      <rect x="-52" y="396" width="104" height="41" fill="url(#power)"/>
-      <rect x="-52" y="396" width="104" height="41" fill="url(#hatch)"/>
-      <path d="M-52 396h104" stroke="#ffe1a7" stroke-width="3"/>
-      <text class="number" y="385">4</text>
+      <rect x="-52" y="380" width="104" height="57" fill="url(#power)"/>
+      <rect x="-52" y="380" width="104" height="57" fill="url(#hatch)"/>
+      <path d="M-52 380h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="369">4</text>
       <text class="month" y="477">SEP</text>
     </g>
   <g transform="translate(700 0)" text-anchor="middle">
       <title>Hulk · Oct · 3 contributions</title>
       <text class="hero" y="251">HULK</text>
-      <rect x="-52" y="406" width="104" height="31" fill="url(#power)"/>
-      <rect x="-52" y="406" width="104" height="31" fill="url(#hatch)"/>
-      <path d="M-52 406h104" stroke="#ffe1a7" stroke-width="3"/>
-      <text class="number" y="395">3</text>
+      <rect x="-52" y="394" width="104" height="43" fill="url(#power)"/>
+      <rect x="-52" y="394" width="104" height="43" fill="url(#hatch)"/>
+      <path d="M-52 394h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="383">3</text>
       <text class="month" y="477">OCT</text>
     </g>
   <g transform="translate(900 0)" text-anchor="middle">
       <title>Loki · Nov · 5 contributions</title>
       <text class="hero" y="251">LOKI</text>
-      <rect x="-52" y="385" width="104" height="52" fill="url(#power)"/>
-      <rect x="-52" y="385" width="104" height="52" fill="url(#hatch)"/>
-      <path d="M-52 385h104" stroke="#ffe1a7" stroke-width="3"/>
-      <text class="number" y="374">5</text>
+      <rect x="-52" y="366" width="104" height="71" fill="url(#power)"/>
+      <rect x="-52" y="366" width="104" height="71" fill="url(#hatch)"/>
+      <path d="M-52 366h104" stroke="#ffe1a7" stroke-width="3"/>
+      <text class="number" y="355">5</text>
       <text class="month" y="477">NOV</text>
     </g>
   <g transform="translate(1100 0)" text-anchor="middle">
-      <title>Spider-Man · Dec · 11 contributions</title>
+      <title>Spider-Man · Dec · 8 contributions</title>
       <text class="hero" y="251">SPIDER-MAN</text>
       <rect x="-52" y="323" width="104" height="114" fill="url(#power)"/>
       <rect x="-52" y="323" width="104" height="114" fill="url(#hatch)"/>
       <path d="M-52 323h104" stroke="#ffe1a7" stroke-width="3"/>
-      <text class="number" y="312">11</text>
+      <text class="number" y="312">8</text>
       <text class="month" y="477">DEC</text>
     </g>
 </svg>
