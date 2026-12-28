@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="98" viewBox="0 0 152 98" role="img" aria-label="email">
+<title>email</title>
+<defs><linearGradient id="hot"><stop stop-color="#ff3c2f"/><stop offset=".55" stop-color="#ff671e"/><stop offset="1" stop-color="#ffae54"/></linearGradient>
+<radialGradient id="bloom"><stop stop-color="#fa451a" stop-opacity=".24"/><stop offset="1" stop-color="#f74213" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle fill="var(--muted)" r="1.1" cx="1.1" cy="1.1"/></pattern>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path stroke="var(--grid)" fill="none" d="M0 34V0H34"/></pattern></defs>
+<style>:root{--paper:#0a0d12;--panel:#10141b;--line:#2b303a;--grid:#1c2129;--text:#f6f7fa;--dim:#afb8c8;--muted:#868fa1;--accent:#ff7843;--signal:#ff472e;--soft:#321d1a;--pop:#ffb572;--white:#ffffff}
+@media(prefers-color-scheme:light){:root{--paper:#fbfaf9;--panel:#f2f1f0;--line:#d7d5d4;--grid:#e9e4e2;--text:#14151c;--dim:#47505e;--muted:#555e6a;--accent:#bf3b0f;--signal:#db2819;--soft:#ffe3d6;--pop:#be4414;--white:#14151c}}
+text{font-family:"Inter","Segoe UI",Arial,sans-serif;fill:var(--text)}
+.mono{font-family:"Cascadia Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace}
+.dim{fill:var(--dim)}.muted{fill:var(--muted)}.orange{fill:var(--accent)}
+@keyframes pulse{0%,100%{opacity:.4}48%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-120}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes reverseSpin{to{transform:rotate(-360deg)}}
+@keyframes draw{0%,2%{stroke-dashoffset:1}28%,84%{stroke-dashoffset:0}99%,100%{stroke-dashoffset:-1}}
+@keyframes lift{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes arrow{0%,67%,100%{transform:translate(0,0)}76%{transform:translate(5px,-5px)}83%{transform:translate(0,0)}}
+.arr{animation:arrow 5s ease infinite}.pulse{animation:pulse 2.5s ease-in-out infinite}.draw{stroke-dasharray:1;animation:draw 7s ease-in-out infinite}.rise{animation:lift .7s ease both}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.moving{display:none!important}}
+</style>
+<rect x="1" y="1" width="150" height="96" rx="18" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/><svg x="49" y="22" width="54" height="54" viewBox="0 0 192 192" fill="#ff3d37"><path fill="url(#gmail-a)" d="M146 44h38v110c0 6.627-5.373 12-12 12h-20a6 6 0 0 1-6-6z"/><path fill="#fc413d" d="M46 44H8v110c0 6.627 5.373 12 12 12h20a6 6 0 0 0 6-6z"/><path fill="url(#gmail-b)" d="M39.226 30.456c-8.033-6.752-20.018-5.714-26.77 2.319-6.752 8.032-5.714 20.017 2.319 26.77l76.078 63.949a8 8 0 0 0 10.295 0l76.078-63.95c8.032-6.752 9.07-18.737 2.318-26.77-6.752-8.032-18.737-9.07-26.769-2.318L96 78.18z"/><defs><linearGradient id="gmail-a" x1="165" x2="165" y1="44" y2="166" gradientUnits="userSpaceOnUse"><stop stop-color="#60d673"/><stop offset=".17" stop-color="#42c868"/><stop offset=".39" stop-color="#0ebc5f"/><stop offset=".62" stop-color="#00a9bb"/><stop offset=".86" stop-color="#3c90ff"/><stop offset="1" stop-color="#3186ff"/></linearGradient><linearGradient id="gmail-b" x1="8" x2="184" y1="46.13" y2="46.13" gradientUnits="userSpaceOnUse"><stop offset=".08" stop-color="#ff63a0"/><stop offset=".3" stop-color="#fc413d"/><stop offset=".5" stop-color="#fc413d"/><stop offset=".65" stop-color="#fc413d"/><stop offset=".72" stop-color="#fc5c30"/><stop offset=".86" stop-color="#feb10c"/><stop offset=".91" stop-color="#fec700"/><stop offset=".96" stop-color="#ffdb0f"/></linearGradient></defs></svg><path pathLength="1" stroke="#ff3d37" stroke-width="3" fill="none" d="M24 96H128" class="draw"/>
+</svg>

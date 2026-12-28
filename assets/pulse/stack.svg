@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="388" viewBox="0 0 1200 388" role="img" aria-label="Tech stack. Python, LangChain, LangGraph, MCP, LLM evals, AI guardrails, FastAPI, Pydantic, SQL, Docker, Git / GitHub, System design">
+<title>Tech stack. Python, LangChain, LangGraph, MCP, LLM evals, AI guardrails, FastAPI, Pydantic, SQL, Docker, Git / GitHub, System design</title>
+<defs><linearGradient id="hot"><stop stop-color="#ff3c2f"/><stop offset=".55" stop-color="#ff671e"/><stop offset="1" stop-color="#ffae54"/></linearGradient>
+<radialGradient id="bloom"><stop stop-color="#fa451a" stop-opacity=".24"/><stop offset="1" stop-color="#f74213" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle fill="var(--muted)" r="1.1" cx="1.1" cy="1.1"/></pattern>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path stroke="var(--grid)" fill="none" d="M0 34V0H34"/></pattern></defs>
+<style>:root{--paper:#0a0d12;--panel:#10141b;--line:#2b303a;--grid:#1c2129;--text:#f6f7fa;--dim:#afb8c8;--muted:#868fa1;--accent:#ff7843;--signal:#ff472e;--soft:#321d1a;--pop:#ffb572;--white:#ffffff}
+@media(prefers-color-scheme:light){:root{--paper:#fbfaf9;--panel:#f2f1f0;--line:#d7d5d4;--grid:#e9e4e2;--text:#14151c;--dim:#47505e;--muted:#555e6a;--accent:#bf3b0f;--signal:#db2819;--soft:#ffe3d6;--pop:#be4414;--white:#14151c}}
+text{font-family:"Inter","Segoe UI",Arial,sans-serif;fill:var(--text)}
+.mono{font-family:"Cascadia Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace}
+.dim{fill:var(--dim)}.muted{fill:var(--muted)}.orange{fill:var(--accent)}
+@keyframes pulse{0%,100%{opacity:.4}48%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-120}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes reverseSpin{to{transform:rotate(-360deg)}}
+@keyframes draw{0%,2%{stroke-dashoffset:1}28%,84%{stroke-dashoffset:0}99%,100%{stroke-dashoffset:-1}}
+@keyframes lift{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes arrow{0%,67%,100%{transform:translate(0,0)}76%{transform:translate(5px,-5px)}83%{transform:translate(0,0)}}
+.arr{animation:arrow 5s ease infinite}.pulse{animation:pulse 2.5s ease-in-out infinite}.draw{stroke-dasharray:1;animation:draw 7s ease-in-out infinite}.rise{animation:lift .7s ease both}
+@keyframes flip{0%{opacity:.5;transform:translateY(14px) scaleY(.41)}7%{opacity:1;transform:translateY(-2px) scaleY(1.03)}10%,93%{opacity:1;transform:translateY(0) scaleY(1)}100%{opacity:.5;transform:translateY(14px) scaleY(.41)}}
+ @keyframes beam{0%,15%,100%{opacity:0}6%{opacity:.93}}
+ .tile{animation:flip 11s cubic-bezier(.25,.8,.28,1) infinite}
+ .beam{animation:beam 11s ease infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.moving{display:none!important}}
+</style>
+<rect x="1" y="1" width="1198" height="386" rx="24" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/><g transform="translate(36 57)">
+ <g transform="translate(0 -1)"><rect x="0" y="-22" width="5" height="24" fill="#ff452a" transform="skewX(-15)" style="animation:pulse 2.7s 0s ease infinite"/><rect x="9" y="-22" width="5" height="24" fill="#ff682d" transform="skewX(-15)" style="animation:pulse 2.7s -0.34s ease infinite"/><rect x="18" y="-22" width="5" height="24" fill="#ff9841" transform="skewX(-15)" style="animation:pulse 2.7s -0.68s ease infinite"/></g>
+ <text x="46" y="0" font-size="33" font-weight="700" letter-spacing="-.8" >Tech stack</text>
+ <path d="M1003 -10H1067" stroke="var(--line)" stroke-width="2"/>
+ <path class="draw" pathLength="1" d="M1003 -10H1067" stroke="url(#hot)" stroke-width="2.5"/>
+ <text x="1128" y="-1" font-size="23" class="mono muted" text-anchor="end">01</text>
+ </g><g transform="translate(125 150)">
+ <g class="tile" style="animation-delay:0s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:0s"/>
+ <g transform="translate(0 -14)"><svg x="-26" y="-26" width="52" height="52" viewBox="0 0 256 255" fill="var(--text)">
+    <defs>
+        <linearGradient x1="12.9593594%" y1="12.0393928%" x2="79.6388325%" y2="78.2008538%" id="linearGradient-1">
+            <stop stop-color="#387EB8" offset="0%"></stop>
+            <stop stop-color="#366994" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="19.127525%" y1="20.5791813%" x2="90.7415328%" y2="88.4290372%" id="linearGradient-2">
+            <stop stop-color="#FFE052" offset="0%"></stop>
+            <stop stop-color="#FFC331" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g>
+        <path d="M126.915866,0.0722755491 C62.0835831,0.0722801733 66.1321288,28.1874648 66.1321288,28.1874648 L66.2044043,57.3145115 L128.072276,57.3145115 L128.072276,66.0598532 L41.6307171,66.0598532 C41.6307171,66.0598532 0.144551098,61.3549438 0.144551098,126.771315 C0.144546474,192.187673 36.3546019,189.867871 36.3546019,189.867871 L57.9649915,189.867871 L57.9649915,159.51214 C57.9649915,159.51214 56.8001363,123.302089 93.5968379,123.302089 L154.95878,123.302089 C154.95878,123.302089 189.434218,123.859386 189.434218,89.9830604 L189.434218,33.9695088 C189.434218,33.9695041 194.668541,0.0722755491 126.915866,0.0722755491 L126.915866,0.0722755491 L126.915866,0.0722755491 Z M92.8018069,19.6589497 C98.9572068,19.6589452 103.932242,24.6339846 103.932242,30.7893845 C103.932246,36.9447844 98.9572068,41.9198193 92.8018069,41.9198193 C86.646407,41.9198239 81.6713721,36.9447844 81.6713721,30.7893845 C81.6713674,24.6339846 86.646407,19.6589497 92.8018069,19.6589497 L92.8018069,19.6589497 L92.8018069,19.6589497 Z" fill="url(#linearGradient-1)"></path>
+        <path d="M128.757101,254.126271 C193.589403,254.126271 189.540839,226.011081 189.540839,226.011081 L189.468564,196.884035 L127.600692,196.884035 L127.600692,188.138693 L214.042251,188.138693 C214.042251,188.138693 255.528417,192.843589 255.528417,127.427208 C255.52844,62.0108566 219.318366,64.3306589 219.318366,64.3306589 L197.707976,64.3306589 L197.707976,94.6863832 C197.707976,94.6863832 198.87285,130.896434 162.07613,130.896434 L100.714182,130.896434 C100.714182,130.896434 66.238745,130.339138 66.238745,164.215486 L66.238745,220.229038 C66.238745,220.229038 61.0044225,254.126271 128.757101,254.126271 L128.757101,254.126271 L128.757101,254.126271 Z M162.87116,234.539597 C156.715759,234.539597 151.740726,229.564564 151.740726,223.409162 C151.740726,217.253759 156.715759,212.278727 162.87116,212.278727 C169.026563,212.278727 174.001595,217.253759 174.001595,223.409162 C174.001618,229.564564 169.026563,234.539597 162.87116,234.539597 L162.87116,234.539597 L162.87116,234.539597 Z" fill="url(#linearGradient-2)"></path>
+    </g>
+</svg></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">Python</text></g></g>
+<g transform="translate(315 150)">
+ <g class="tile" style="animation-delay:0.14s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:0.14s"/>
+ <g transform="translate(0 -14)"><svg x="-26" y="-26" width="52" height="52" viewBox="0 0 24 24" fill="var(--text)"><path d="M13.796 0a6.93 6.93 0 0 0-4.91 2.019L5.451 5.455l3.273 3.27 3.432-3.432a2.284 2.284 0 0 1 3.277 0 2.28 2.28 0 0 1 0 3.275L12 12.001l3.273 3.273 3.433-3.435c2.692-2.692 2.692-7.127 0-9.82A6.92 6.92 0 0 0 13.796 0m-5.07 8.728-3.433 3.434c-2.692 2.693-2.692 7.126 0 9.819A6.92 6.92 0 0 0 10.203 24a6.93 6.93 0 0 0 4.911-2.02l3.432-3.432-3.271-3.272-3.433 3.433a2.284 2.284 0 0 1-3.277 0 2.28 2.28 0 0 1 0-3.276L12 12z"/></svg></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">LangChain</text></g></g>
+<g transform="translate(505 150)">
+ <g class="tile" style="animation-delay:0.28s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:0.28s"/>
+ <g transform="translate(0 -14)"><svg x="-26" y="-26" width="52" height="52" viewBox="0 0 24 24" fill="var(--accent)"><path d="M5 19H10A5 5 0 115 14ZM19 14A5 5 0 1114 19H19ZM10 5A5 5 0 105 10V5ZM19 5V10A5 5 0 1014 5Z"/></svg></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">LangGraph</text></g></g>
+<g transform="translate(695 150)">
+ <g class="tile" style="animation-delay:0.42000000000000004s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:0.42000000000000004s"/>
+ <g transform="translate(0 -14)"><svg x="-26" y="-26" width="52" height="52" viewBox="0 0 24 24" fill="var(--text)"><path d="M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0 2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l.1-.098 7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0 .835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902 4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0 2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18.84.84 0 0 0-.59-.245"/></svg></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">MCP</text></g></g>
+<g transform="translate(885 150)">
+ <g class="tile" style="animation-delay:0.56s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:0.56s"/>
+ <g transform="translate(0 -14)"><g fill="none" stroke="#fa6542" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-19-19H19V20H-19Z" stroke-linejoin="round"/><path d="M-10 9V-1M1 9V-10M11 9V-5"/></g></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">LLM evals</text></g></g>
+<g transform="translate(1075 150)">
+ <g class="tile" style="animation-delay:0.7000000000000001s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:0.7000000000000001s"/>
+ <g transform="translate(0 -14)"><g fill="none" stroke="#fa7843" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0-24 21-16V-2Q20 16 0 25Q-20 16-21-2V-16Z"/><path d="M-10-1-3 7 11-8"/></g></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">AI guardrails</text></g></g>
+<g transform="translate(125 286)">
+ <g class="tile" style="animation-delay:0.8400000000000001s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:0.8400000000000001s"/>
+ <g transform="translate(0 -14)"><svg x="-26" y="-26" width="52" height="52" viewBox="0 0 256 256" fill="var(--text)">
+
+    <g>
+        <path d="M128.000174,7.10542736e-15 C57.3307104,7.10542736e-15 0,57.3306183 0,127.999964 C0,198.669366 57.3307104,256.000056 128.000174,256.000056 C198.669334,256.000056 256,198.669366 256,127.999964 C256,57.3306183 198.669334,7.10542736e-15 128.000174,7.10542736e-15 Z M121.330642,230.60518 L121.330642,150.31662 L76.6976362,150.31662 L140.825663,25.3948123 L140.825663,105.683328 L183.791664,105.683328 L121.330642,230.60518 Z" fill="#009688"></path>
+    </g>
+</svg></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">FastAPI</text></g></g>
+<g transform="translate(315 286)">
+ <g class="tile" style="animation-delay:0.9800000000000001s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:0.9800000000000001s"/>
+ <g transform="translate(0 -14)"><svg x="-26" y="-26" width="52" height="52" viewBox="0 0 256 222" fill="var(--text)">
+
+    <g>
+        <path d="M254.148101,167.529997 L135.987138,3.83240524 C132.267328,-1.27746841 123.693416,-1.27746841 120.010674,3.83240524 L1.84971125,167.529997 C0.64697725,169.205091 0,171.215285 0,173.277446 C0.00591136159,177.524014 2.72411313,181.29204 6.75200207,182.637208 L124.914818,221.282828 L124.933353,221.282828 C126.917015,221.929614 129.054849,221.929614 131.038512,221.282828 L131.057046,221.282828 L249.218009,182.639061 C252.209211,181.670812 254.550824,179.32092 255.50851,176.326319 C256.495255,173.342227 255.978081,170.065174 254.1203,167.529997 L254.148101,167.529997 Z M128.004466,26.3903567 L175.364859,92.006917 L131.07558,77.5261616 C130.732698,77.4149565 130.371281,77.4334907 130.030252,77.3519403 C129.695449,77.2692526 129.354569,77.2134723 129.010872,77.1851326 C128.669843,77.1387972 128.345495,77.0090579 128.004466,77.0090579 C127.661584,77.0090579 127.346503,77.1387972 127.003621,77.1851326 C126.662592,77.222201 126.319709,77.2778035 125.987947,77.3519403 C125.635798,77.4168099 125.274382,77.4168099 124.961154,77.5261616 L80.9387676,91.9235132 L80.6607549,92.0161841 L128.023001,26.3866499 L128.004466,26.3866499 L128.004466,26.3903567 Z M61.08866,119.10945 L112.648898,102.235931 L118.153549,100.443676 L118.153549,198.374581 L25.7050554,168.130504 L61.0868065,119.10945 L61.08866,119.10945 Z M137.864651,198.356047 L137.864651,100.443676 L194.927686,119.10945 L230.311291,168.102703 L137.855383,198.356047 L137.864651,198.356047 Z" fill="#E520E9"></path>
+    </g>
+</svg></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">Pydantic</text></g></g>
+<g transform="translate(505 286)">
+ <g class="tile" style="animation-delay:1.12s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:1.12s"/>
+ <g transform="translate(0 -14)"><g fill="none" stroke="#fa7843" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cy="-15" rx="20" ry="8"/><path d="M-20-15V15A20 8 0 0 0 20 15V-15M-20 0A20 8 0 0 0 20 0"/></g></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">SQL</text></g></g>
+<g transform="translate(695 286)">
+ <g class="tile" style="animation-delay:1.2600000000000002s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:1.2600000000000002s"/>
+ <g transform="translate(0 -14)"><svg x="-26" y="-26" width="52" height="52" viewBox="0 0 256 185" fill="var(--text)">
+    <g>
+        <path d="M250.715745,70.4971666 C244.951102,66.4973277 231.740464,64.997388 221.412146,66.9973071 C220.211179,56.9977092 214.68673,48.2480609 205.078993,40.4983724 L199.554544,36.4985331 L195.711449,42.248302 C190.90758,49.7480006 188.505646,60.2475786 189.226226,70.2471769 C189.46642,73.7470364 190.667387,79.9967847 194.270289,85.496564 C190.90758,87.4964838 183.941971,89.996383 174.814621,89.996383 L1.15476998,89.996383 L0.674383104,91.9963028 C-1.00697093,101.9959 -1.00697093,133.244645 18.6888904,157.243681 C33.5808831,175.492947 55.6786788,184.742575 84.7420842,184.742575 C147.672763,184.742575 194.270289,154.493791 216.127891,99.7459909 C224.774854,99.9959813 243.269748,99.7459909 252.637292,80.996745 C252.877486,80.4967649 253.357872,79.4968046 255.039227,75.7469554 L256,73.7470364 L250.715745,70.4971666 L250.715745,70.4971666 Z M139.986573,0 L113.565295,0 L113.565295,24.9989952 L139.986573,24.9989952 L139.986573,0 L139.986573,0 Z M139.986573,29.9987943 L113.565295,29.9987943 L113.565295,54.9977896 L139.986573,54.9977896 L139.986573,29.9987943 L139.986573,29.9987943 Z M108.761427,29.9987943 L82.3401495,29.9987943 L82.3401495,54.9977896 L108.761427,54.9977896 L108.761427,29.9987943 L108.761427,29.9987943 Z M77.5362814,29.9987943 L51.1150037,29.9987943 L51.1150037,54.9977896 L77.5362814,54.9977896 L77.5362814,29.9987943 L77.5362814,29.9987943 Z M46.311135,59.9975886 L19.8898576,59.9975886 L19.8898576,84.9965839 L46.311135,84.9965839 L46.311135,59.9975886 L46.311135,59.9975886 Z M77.5362814,59.9975886 L51.1150037,59.9975886 L51.1150037,84.9965839 L77.5362814,84.9965839 L77.5362814,59.9975886 L77.5362814,59.9975886 Z M108.761427,59.9975886 L82.3401495,59.9975886 L82.3401495,84.9965839 L108.761427,84.9965839 L108.761427,59.9975886 L108.761427,59.9975886 Z M139.986573,59.9975886 L113.565295,59.9975886 L113.565295,84.9965839 L139.986573,84.9965839 L139.986573,59.9975886 L139.986573,59.9975886 Z M171.211719,59.9975886 L144.790441,59.9975886 L144.790441,84.9965839 L171.211719,84.9965839 L171.211719,59.9975886 L171.211719,59.9975886 Z" fill="#2396ED" fill-rule="nonzero"></path>
+    </g>
+</svg></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">Docker</text></g></g>
+<g transform="translate(885 286)">
+ <g class="tile" style="animation-delay:1.4000000000000001s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:1.4000000000000001s"/>
+ <g transform="translate(0 -14)"><svg x="-26" y="-26" width="52" height="52" viewBox="0 0 256 256" fill="var(--text)">
+    <g>
+        <path d="M251.172245,116.593517 L139.398753,4.82845302 C132.966433,-1.60948434 122.525852,-1.60948434 116.085106,4.82845302 L92.8753863,28.0381721 L122.317995,57.4807809 C129.16041,55.1690784 137.005593,56.7195763 142.460425,62.1744081 C147.940536,67.6629464 149.479799,75.5755422 147.111919,82.4404282 L175.487156,110.815665 C182.352042,108.450594 190.273064,109.98143 195.755985,115.472777 C203.418591,123.132574 203.418591,135.547794 195.755985,143.213209 C188.09057,150.878624 175.67535,150.878624 168.007126,143.213209 C162.243319,137.443783 160.81922,128.977839 163.737639,121.877008 L137.275245,95.4146135 L137.272436,165.052198 C139.140337,165.979126 140.904309,167.212221 142.460425,168.762719 C150.123031,176.422516 150.123031,188.837736 142.460425,196.508768 C134.79501,204.171375 122.374173,204.171375 114.719993,196.508768 C107.057387,188.837736 107.057387,176.422516 114.719993,168.762719 C116.613174,166.872347 118.804095,165.442631 121.141077,164.481996 L121.141077,94.1955625 C118.804095,93.2405457 116.615983,91.8192558 114.719993,89.9148396 C108.914052,84.1173254 107.518042,75.5980132 110.492639,68.4690928 L81.4713611,39.4421974 L4.83125614,116.076685 C-1.60949009,122.52024 -1.60949009,132.960821 4.83125614,139.398759 L116.604747,251.166631 C123.039876,257.604569 133.477648,257.604569 139.921203,251.166631 L251.172245,139.9184 C257.61018,133.477654 257.61018,123.031455 251.172245,116.593517" fill="#DE4C36"></path>
+    </g>
+</svg></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">Git / GitHub</text></g></g>
+<g transform="translate(1075 286)">
+ <g class="tile" style="animation-delay:1.54s"><rect x="-91" y="-58" width="182" height="126" rx="16" fill="var(--panel)"/>
+ <rect class="beam" x="-90" y="-57" width="180" height="124" rx="16" fill="none" opacity="0" stroke="url(#hot)" stroke-width="2" style="animation-delay:1.54s"/>
+ <g transform="translate(0 -14)"><g fill="none" stroke="#fa7843" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-23" width="18" height="13" rx="2"/><rect x="-24" y="9" width="18" height="13" rx="2"/><rect x="6" y="9" width="18" height="13" rx="2"/><path d="M0-10V0M-15 8V0H15V8"/></g></g>
+ <text x="0" y="43" font-size="22" font-weight="600" letter-spacing="-.4" text-anchor="middle">System design</text></g></g>
+</svg>

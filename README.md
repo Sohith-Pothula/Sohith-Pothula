@@ -1,35 +1,36 @@
-<img src="assets/cover.webp" width="100%" alt="Sohith Pothula · AI Engineer">
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/sohith-pothula/" target="_blank" rel="noopener noreferrer"><img src="assets/linkedin.svg" height="38" alt="LinkedIn"></a>
-  <a href="mailto:sohithpothual@gmail.com" target="_blank" rel="noopener noreferrer"><img src="assets/email.svg" height="38" alt="Email Sohith"></a>
-  <a href="https://x.com/Sohith_Pothula" target="_blank" rel="noopener noreferrer"><img src="assets/x.svg" height="38" alt="X"></a>
-  <a href="https://leetcode.com/u/Sohith_Pothula/" target="_blank" rel="noopener noreferrer"><img src="assets/leetcode.svg" height="38" alt="LeetCode"></a>
+  <picture><source media="(max-width: 650px)" srcset="assets/pulse/profile-small.svg"><img src="assets/pulse/profile.svg" width="100%" alt="Sohith Pothula, AI Engineer. I build agents that use tools, trace the sources behind answers and turn failure cases into evals."></picture>
 </p>
 
-I’m **Sohith**, an AI engineer building retrieval systems and agents in Python. When an agent gives a convincing but wrong answer, I want to know what it retrieved, which tool it called and how to catch the same mistake in an eval.
+<p align="center">
+  <a href="https://www.linkedin.com/in/sohith-pothula/" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width: 650px)" srcset="assets/pulse/linkedin-small.svg"><img src="assets/pulse/linkedin.svg" width="24%" alt="LinkedIn"></picture></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sohithpothual%40gmail.com" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width: 650px)" srcset="assets/pulse/email-small.svg"><img src="assets/pulse/email.svg" width="24%" alt="Email sohithpothual@gmail.com in Gmail"></picture></a>
+  <a href="https://x.com/Sohith_Pothula" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width: 650px)" srcset="assets/pulse/x-small.svg"><img src="assets/pulse/x.svg" width="24%" alt="X"></picture></a>
+  <a href="https://leetcode.com/u/Sohith_Pothula/" target="_blank" rel="noopener noreferrer"><picture><source media="(max-width: 650px)" srcset="assets/pulse/leetcode-small.svg"><img src="assets/pulse/leetcode.svg" width="24%" alt="LeetCode"></picture></a>
+</p>
 
-## <img src="assets/slashes.svg" width="22" alt=""> My stack
+<picture>
+  <source media="(max-width: 650px)" srcset="assets/pulse/stack-small.svg">
+  <img src="assets/pulse/stack.svg" width="100%" alt="Tech stack — Python, LangChain, LangGraph, MCP, LLM evals, AI guardrails, FastAPI, Pydantic, SQL, Docker, Git/GitHub and system design.">
+</picture>
 
-| Area | Tools and skills |
-| :--- | :--- |
-| Agents & retrieval | LangChain, LangGraph, MCP, RAG |
-| Quality & safety | LLM evals, AI guardrails |
-| Backend | Python, FastAPI, Pydantic, SQL |
-| Architecture & delivery | System design, Docker, Git/GitHub |
+<picture><source media="(max-width: 650px)" srcset="assets/pulse/heading-0-small.svg"><img src="assets/pulse/heading-0.svg" alt="Latest projects" width="100%"></picture>
 
-## <img src="assets/slashes.svg" width="22" alt=""> Latest projects
+<p align="center">
+  <a href="https://github.com/Sohith-Pothula/dr-vector-von-dooms.git" target="_blank" rel="noopener noreferrer"><img src="assets/pulse/doom.svg" width="355" alt="Dr Doom — an AR mirror controlled by hand gestures and a finger snap."></a>
+  <a href="https://github.com/Sohith-Pothula/Form-Check" target="_blank" rel="noopener noreferrer"><img src="assets/pulse/form.svg" width="355" alt="Form Check — real-time dumbbell coaching using MediaPipe and Gemini."></a>
+</p>
 
-I gave my webcam two very different jobs.
+<picture><source media="(max-width: 650px)" srcset="assets/pulse/heading-1-small.svg"><img src="assets/pulse/heading-1.svg" alt="Featured repos" width="100%"></picture>
 
-**[Dr Doom](https://github.com/Sohith-Pothula/Dr-Vector-Von-Doom)** &nbsp;·&nbsp; Snap your fingers to suit up as Doctor Doom in an AR mirror. Hand gestures trigger spells and spatial audio.
+<p align="center">
+  <a href="https://github.com/Sohith-Pothula/GenAI-Laboratory" target="_blank" rel="noopener noreferrer"><img src="assets/pulse/repo-0.svg" width="355" alt="Gen AI Laboratory — My generative AI experiments and the apps I build with LangChain."></a>
+  <a href="https://github.com/Sohith-Pothula/AgenticAI-Laboratory" target="_blank" rel="noopener noreferrer"><img src="assets/pulse/repo-1.svg" width="355" alt="Agentic AI Laboratory — LangGraph exercises and projects where I build and test AI agents."></a>
+</p>
 
-**[Form Check](https://github.com/Sohith-Pothula/Form-Check)** &nbsp;·&nbsp; A dumbbell coach that tracks your joints with MediaPipe, checks each rep and gives spoken feedback while you lift.
+<p align="center">
+  <a href="https://github.com/Sohith-Pothula/DSA-Laboratory" target="_blank" rel="noopener noreferrer"><img src="assets/pulse/repo-2.svg" width="355" alt="DSA — I solve LeetCode problems daily and keep my Python solutions here."></a>
+  <a href="https://github.com/Sohith-Pothula/Projects" target="_blank" rel="noopener noreferrer"><img src="assets/pulse/repo-3.svg" width="355" alt="Projects — My mini projects, larger builds and vibe-coded experiments in one place."></a>
+</p>
 
-## <img src="assets/slashes.svg" width="22" alt=""> Featured repos
-
-[**Gen&nbsp;AI&nbsp;Laboratory**](https://github.com/Sohith-Pothula/GenAI-Laboratory) &emsp; [**Agentic&nbsp;AI&nbsp;Laboratory**](https://github.com/Sohith-Pothula/AgenticAI-Laboratory) &emsp; [**DSA**](https://github.com/Sohith-Pothula/DSA-Laboratory) &emsp; [**Projects**](https://github.com/Sohith-Pothula/Projects)
-
-## <img src="assets/slashes.svg" width="22" alt=""> Contributions
-
-<img src="assets/multiverse.svg" width="100%" alt="My public GitHub contributions by month over the last six months, including the current month to date. Each bar represents a month in a different comic universe.">
+<picture><source media="(max-width: 650px)" srcset="assets/pulse/multiverse-small.svg"><img src="assets/pulse/multiverse.svg" width="100%" alt="Multiverse of Contribution — my GitHub activity, one square per day. A masked runner swings on webs over the calendar and highlights active days."></picture>
